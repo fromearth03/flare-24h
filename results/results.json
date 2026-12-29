@@ -1,0 +1,99 @@
+{
+  "data": {
+    "train": {
+      "rows": 14275,
+      "regions": 894,
+      "flare_rows": 674
+    },
+    "val": {
+      "rows": 6620,
+      "regions": 442,
+      "flare_rows": 192
+    },
+    "test": {
+      "rows": 14040,
+      "regions": 848,
+      "flare_rows": 727
+    }
+  },
+  "years": [
+    2010,
+    2024
+  ],
+  "models": {
+    "flared yesterday": {
+      "tss": 0.484,
+      "caught": 371.0,
+      "missed": 356.0,
+      "false_alarms": 347.0,
+      "precision": 0.517,
+      "recall": 0.51,
+      "tss_95_range": [
+        0.425,
+        0.543
+      ]
+    },
+    "magnetic flux near the neutral line (R)": {
+      "tss": 0.704,
+      "caught": 673.0,
+      "missed": 54.0,
+      "false_alarms": 2948.0,
+      "precision": 0.186,
+      "recall": 0.926,
+      "tss_95_range": [
+        0.667,
+        0.738
+      ]
+    },
+    "logistic regression": {
+      "tss": 0.737,
+      "caught": 668.0,
+      "missed": 59.0,
+      "false_alarms": 2416.0,
+      "precision": 0.217,
+      "recall": 0.919,
+      "tss_95_range": [
+        0.699,
+        0.769
+      ]
+    },
+    "boosted trees, magnetic only": {
+      "tss": 0.681,
+      "caught": 698.0,
+      "missed": 29.0,
+      "false_alarms": 3710.0,
+      "precision": 0.158,
+      "recall": 0.96,
+      "tss_95_range": [
+        0.65,
+        0.708
+      ]
+    },
+    "boosted trees, magnetic and history": {
+      "tss": 0.753,
+      "caught": 655.0,
+      "missed": 72.0,
+      "false_alarms": 1975.0,
+      "precision": 0.249,
+      "recall": 0.901,
+      "tss_95_range": [
+        0.72,
+        0.785
+      ]
+    }
+  },
+  "probability": {
+    "brier": 0.0318,
+    "brier_skill_against_average_rate": 0.352
+  },
+  "most_used_inputs": {
+    "flux_24h": 0.277,
+    "R_VALUE": 0.18,
+    "TOTUSJH": 0.085,
+    "SAVNCPP": 0.069,
+    "flares_24h": 0.057,
+    "ABSNJZH": 0.052,
+    "largest_before": 0.038,
+    "TOTUSJZ": 0.03
+  }
+}
