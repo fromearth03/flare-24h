@@ -46,7 +46,7 @@ pytest
 python flare.py
 ```
 
-It downloads the data (about 10 minutes), trains on a CPU, and writes `results/`.
+It downloads the data, trains on a CPU and writes `results/`. The whole run takes about 12 minutes.
 
 ## Limits
 
