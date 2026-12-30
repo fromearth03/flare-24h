@@ -1,5 +1,7 @@
 # flare-24h
 
+![The Sun during the X5.8 flare of 11 May 2024, NASA/SDO](pictures/cover.webp)
+
 Will a sunspot group produce a strong solar flare (class M or X) in the next 24 hours?
 
 The model learns from one solar cycle and is tested on the next one. That is the hard version of the problem: random splits mix images of the same sunspot group into training and testing, which makes scores look much better than they are.
